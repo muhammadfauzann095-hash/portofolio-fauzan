@@ -1,0 +1,129 @@
+<!-- ======================= --><!-- FILE 1: index.html --><!-- ======================= --><!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Fauzan | Roblox Builder</title><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{
+background:url('nature.jpg') center/cover no-repeat fixed;
+color:white;
+overflow-x:hidden;
+}
+
+/* overlay gelap */
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.65);
+z-index:-1;
+}
+
+header{
+padding:20px 40px;
+font-size:22px;
+color:#38bdf8;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+flex-direction:column;
+animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#cbd5e1;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+margin:10px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#0ea5e9;
+transform:scale(1.05);
+}
+
+/* loading screen */
+#loader{
+position:fixed;
+width:100%;
+height:100%;
+background:#020617;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+transition:opacity 0.5s;
+}
+
+.spinner{
+width:50px;
+height:50px;
+border:5px solid #1e293b;
+border-top:5px solid #38bdf8;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+100%{transform:rotate(360deg)}
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.fade-out{
+opacity:0;
+pointer-events:none;
+}
+
+</style></head>
+<body><div id="loader"><div class="spinner"></div></div>
+<div class="overlay"></div><header>
+Muhammad Fauzan
+</header><div class="hero">
+<h1>Roblox Developer & Building Designer</h1>
+<p>Balikpapan, Kalimantan Timur</p><p style="max-width:600px;margin-top:15px;color:#e2e8f0;line-height:1.6;">
+Halo, saya Muhammad Fauzan, seorang Roblox Developer dan Building Designer yang berasal dari Balikpapan, Kalimantan Timur. Saya berfokus pada pembuatan map, bangunan, dan environment yang detail dan imersif menggunakan Roblox Studio. Saya memiliki ketertarikan dalam menciptakan dunia virtual dengan desain yang menarik, atmosfer yang kuat, dan pengalaman visual yang baik untuk pemain. Saya terus mengembangkan kemampuan saya untuk menjadi developer yang lebih profesional dan menghasilkan build berkualitas tinggi.
+</p><a href="portfolio.html" class="btn" onclick="transition(event)">Lihat Portfolio</a> <a href="kontak.html" class="btn" onclick="transition(event)">Hubungi Saya</a>
+
+</div><script>
+window.onload=function(){
+document.getElementById("loader").style.opacity="0";
+setTimeout(()=>{
+document.getElementById("loader").style.display="none";
+},500);
+}
+
+function transition(e){
+e.preventDefault();
+const link=e.target.href;
+document.body.classList.add("fade-out");
+setTimeout(()=>{window.location=link},300);
+}
+</script></body>
+</html>
